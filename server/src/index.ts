@@ -19,6 +19,9 @@ app.use(bodyParser.urlencoded({ extended: false }));
 app.use(cors());
 
 /* Routes */
+app.get("/hello", (req, res) => {
+  res.send("Hello, World!");
+});
 
 /* Server */
 const PORT = process.env.PORT || 3001;
