@@ -43,8 +43,8 @@ model Purchases {
   productId String
   timestamp DateTime
   quantity Int
-  unitCoast Float
-  totalCoast Float
+  unitCost Float
+  totalCost Float
   product Products @relation(fields: [productId], references: [productId])
 }
 
