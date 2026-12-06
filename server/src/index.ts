@@ -5,6 +5,8 @@ import cors from "cors";
 import helmet from "helmet";
 import morgan from "morgan";
 
+import dashboardRoutes from "@/src/routes/dashboardRoutes.js";
+
 dotenv.config();
 
 const app = express();
@@ -19,9 +21,7 @@ app.use(bodyParser.urlencoded({ extended: false }));
 app.use(cors());
 
 /* Routes */
-app.get("/hello", (req, res) => {
-  res.send("Hello, World!");
-});
+app.use("/dashboard", dashboardRoutes);
 
 /* Server */
 const PORT = process.env.PORT || 3001;
