@@ -2,7 +2,7 @@ import { ShoppingBag } from "lucide-react";
 
 import { useGetDashboardMetricsQuery } from "@/state/api";
 
-import Rating from "./Rating";
+import Rating from "@/app/_components/Rating";
 
 const CardPopularProducts = () => {
   const { data: dashboardMetrics, isLoading } = useGetDashboardMetricsQuery();
