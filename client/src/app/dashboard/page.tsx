@@ -3,6 +3,7 @@
 import CardPopularProducts from "@/app/_components/CardPopularProducts";
 import CardSalesSummary from "@/app/_components/CardSalesSummary";
 import CardPurchaseSummary from "@/app/_components/CardPurchaseSummary";
+import CardExpenseSummary from "@/app/_components/CardExpenseSummary";
 
 export default function Dashboard() {
   return (
@@ -10,7 +11,7 @@ export default function Dashboard() {
       <CardPopularProducts />
       <CardSalesSummary />
       <CardPurchaseSummary />
-      <div className="row-span-3 bg-gray-500" />
+      <CardExpenseSummary />
       <div className="md:row-span-1 xl:row-span-2 bg-gray-500" />
       <div className="md:row-span-1 xl:row-span-2 bg-gray-500" />
       <div className="md:row-span-1 xl:row-span-2 bg-gray-500" />
